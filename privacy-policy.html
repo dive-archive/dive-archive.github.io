@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Dive Archive</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <a href="index.html">&larr; Dive Archive</a>
+  <h1>Privacy Policy</h1>
+  <p class="muted">Last updated: August 23, 2026</p>
+
+  <p>Dive Archive is a personal dive-logging app. This policy explains what data the app handles and how.</p>
+
+  <h2>The short version</h2>
+  <p>Your dive data lives in <strong>your own iCloud account</strong>, not on any server we operate — because we don't operate one. Dive Archive has no backend, no user accounts of our own, and no analytics or advertising SDKs of any kind. The only places your data goes are services <em>you</em> explicitly choose to connect: Apple Health, PADI, and Strava.</p>
+
+  <h2>What data the app reads</h2>
+  <ul>
+    <li><strong>Dive computer data (Apple Health).</strong> With your permission, Dive Archive reads underwater depth and water temperature samples that your Apple Watch (or another HealthKit-connected dive computer) has already recorded to Health, to build your dive log. This requires your explicit HealthKit authorization, which you can revoke at any time in iOS Settings.</li>
+    <li><strong>Location.</strong> With your permission, the app uses your device's location to identify or name a new dive site, and to look up historical air temperature and country/region information for a dive.</li>
+    <li><strong>Dive computer files you import.</strong> If you import a FIT, UDDF, or similar logbook file from Garmin, Suunto, or another dive computer, that file is read on your device to build the corresponding dive entries. The file itself is not uploaded anywhere by Dive Archive.</li>
+  </ul>
+
+  <h2>Where your data is stored</h2>
+  <p>All dive data — sites, depths, times, conditions, equipment, notes, buddies — is stored in your <strong>private iCloud database</strong> via Apple's CloudKit, associated with your own Apple ID. We do not operate a server, and we do not have access to your dive data. If you use the app on more than one of your own devices, iCloud syncs the data between them the same way it syncs any other app's data.</p>
+
+  <h2>Third-party integrations (opt-in only)</h2>
+  <p>Dive Archive can optionally connect to the following services, only if you sign in to them yourself from within the app:</p>
+  <ul>
+    <li><strong>PADI.</strong> If you sign in with your PADI account, the app can pull your existing PADI logbook and push dives you've logged in Dive Archive up to your PADI logbook. Your PADI credentials are entered directly on PADI's own sign-in page — Dive Archive never sees your password, only the resulting session tokens, which are stored securely in your device's Keychain.</li>
+    <li><strong>Strava.</strong> If you sign in with your Strava account, the app can create Strava activities from dives detected on your dive computer, including a depth-profile chart. Sign-in uses Strava's own OAuth login page; Dive Archive never sees your Strava password, only the resulting access token, stored in your device's Keychain.</li>
+  </ul>
+  <p>You can disconnect either integration at any time from Settings, which removes the stored tokens from your device.</p>
+
+  <h2>What we don't do</h2>
+  <ul>
+    <li>We don't run analytics, crash reporting, or advertising SDKs of any kind.</li>
+    <li>We don't sell, rent, or share your data with third parties.</li>
+    <li>We don't have an account system, login, or server of our own — there's nothing for us to store about you beyond what lives in your own iCloud account and, if you choose to connect them, PADI's and Strava's own systems under their own privacy policies.</li>
+  </ul>
+
+  <h2>Your choices</h2>
+  <ul>
+    <li>HealthKit, Location, and each third-party integration are all opt-in and can be turned off at any time in iOS Settings or within the app.</li>
+    <li>Deleting the app removes its local data; your dive history remains in your iCloud account unless you also delete it from the app (which removes it from iCloud too, since that's the only place it's stored).</li>
+  </ul>
+
+  <h2>Children's privacy</h2>
+  <p>Dive Archive is not directed at children and does not knowingly collect data from children under 13.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted here with a new "Last updated" date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to <a href="mailto:jmj10585@gmail.com">jmj10585@gmail.com</a>.</p>
+
+  <footer>&copy; 2026 Dive Archive</footer>
+</main>
+</body>
+</html>
